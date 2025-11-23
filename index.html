@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zotero AI Newton — AI superpowers for your research</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-deco bg-deco-1"></div>
+  <div class="bg-deco bg-deco-2"></div>
+  <header class="nav">
+    <div class="logo">Zotero AI Newton</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a href="#why">Why Newton</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn ghost" href="https://github.com/newtontech/Zotero-AI-Newton" target="_blank" rel="noreferrer">GitHub</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">Transform Zotero into an AI-powered research studio</p>
+        <h1>Chat with papers, collections, and notes—<span class="gradient-text">all locally powered</span>.</h1>
+        <p class="lede">Zotero AI Newton brings conversational intelligence to your library. Summaries, Q&A, tone control, and cross-collection reasoning with OpenAI, DeepSeek, or your own models.</p>
+        <div class="hero__actions">
+          <a class="btn primary" href="https://github.com/newtontech/Zotero-AI-Newton/releases/download/v0.0.1-beta1/zotero-ai-newton-0.0.1-beta.xpi">Download XPI (beta)</a>
+          <a class="btn secondary" href="https://github.com/newtontech/Zotero-AI-Newton" target="_blank" rel="noreferrer">Explore on GitHub</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__value">7x</span>
+            <span class="stat__label">Faster paper digestion</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value">Zero</span>
+            <span class="stat__label">Cloud data leakage</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value">Multi-turn</span>
+            <span class="stat__label">Context aware chats</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__panel">
+        <div class="panel__card glass">
+          <div class="panel__badge">AI Workspace</div>
+          <h3>Ask your library anything</h3>
+          <ul class="panel__list">
+            <li>Instant PDF summaries & citations</li>
+            <li>Chat across collections with synced context</li>
+            <li>Concise, detailed, or creative tones</li>
+            <li>Works with OpenAI, DeepSeek, or custom LLMs</li>
+          </ul>
+          <div class="panel__cta">
+            <span>Ready in 2 minutes · Hot reload for devs</span>
+            <a class="btn small" href="#install">See how</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="section__header">
+        <p class="eyebrow">Killer features</p>
+        <h2>Everything you need to accelerate discovery</h2>
+        <p class="section__lede">Built to feel magical from day one, engineered to respect your local-first workflow.</p>
+      </div>
+      <div class="grid features">
+        <article class="card">
+          <div class="icon">🧠</div>
+          <h3>AI Knowledge Workspace</h3>
+          <p>Multi-turn conversations with full history and automatic syncing to your Zotero selection—no copy/paste needed.</p>
+        </article>
+        <article class="card">
+          <div class="icon">📄</div>
+          <h3>PDF Superpowers</h3>
+          <p>Get rapid summaries, citations, and Q&A on attached PDFs. Flip tone between concise, detailed, or creative instantly.</p>
+        </article>
+        <article class="card">
+          <div class="icon">📂</div>
+          <h3>Collection Intelligence</h3>
+          <p>Aggregate and reason across folders before LLM calls to keep responses focused, accurate, and grounded in your library.</p>
+        </article>
+        <article class="card">
+          <div class="icon">🔌</div>
+          <h3>Model Agnostic</h3>
+          <p>Plug in OpenAI, DeepSeek, or custom endpoints with your own API key. No telemetry, everything stays local.</p>
+        </article>
+        <article class="card">
+          <div class="icon">🎛️</div>
+          <h3>Tone Mastery</h3>
+          <p>Switch between concise briefs, deep dives, or creative inspiration for lectures, slides, and literature reviews.</p>
+        </article>
+        <article class="card">
+          <div class="icon">⚡</div>
+          <h3>Lightning Dev Loop</h3>
+          <p>Hot reload, lint checks, and build scripts baked in. Contribute prompts, new models, or PDF magic with ease.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="install" class="section alt">
+      <div class="section__header">
+        <p class="eyebrow">2-min setup</p>
+        <h2>Install and start chatting with your papers</h2>
+      </div>
+      <div class="timeline">
+        <div class="step">
+          <div class="step__index">1</div>
+          <div>
+            <h3>Download & add to Zotero</h3>
+            <p>Grab the <a href="https://github.com/newtontech/Zotero-AI-Newton/releases/download/v0.0.1-beta1/zotero-ai-newton-0.0.1-beta.xpi">latest XPI</a>, then Zotero → Tools → Add-ons → Install Add-on From File.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step__index">2</div>
+          <div>
+            <h3>Plug in your model</h3>
+            <p>Edit → Preferences → Zotero AI Newton. Enter your OpenAI/DeepSeek API key, URL, and model. Choose auto/item/collection scope.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step__index">3</div>
+          <div>
+            <h3>Start a chat</h3>
+            <p>Select an item or collection, open the AI Workspace tab or sidebar, and ask away. Refresh context anytime.</p>
+          </div>
+        </div>
+      </div>
+      <div class="install__cta">
+        <a class="btn primary" href="https://github.com/newtontech/Zotero-AI-Newton/releases/download/v0.0.1-beta1/zotero-ai-newton-0.0.1-beta.xpi">Download beta XPI</a>
+        <a class="btn secondary" href="https://github.com/newtontech/Zotero-AI-Newton" target="_blank" rel="noreferrer">View repository</a>
+      </div>
+    </section>
+
+    <section id="why" class="section">
+      <div class="section__header">
+        <p class="eyebrow">Why researchers love Newton</p>
+        <h2>Built for focus, privacy, and speed</h2>
+      </div>
+      <div class="grid benefits">
+        <div class="card glass">
+          <h3>Local-first & private</h3>
+          <p>Your library stays on your machine. No telemetry, no surprise uploads—just your chosen API endpoint.</p>
+        </div>
+        <div class="card glass">
+          <h3>Context that sticks</h3>
+          <p>Multi-turn chats remember what matters. Newton auto-syncs selections so every answer stays grounded.</p>
+        </div>
+        <div class="card glass">
+          <h3>Ready for teams</h3>
+          <p>Share prompts, models, and presets. Contributors can build new workflows with linting and hot reload built-in.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="cta">
+      <div class="cta">
+        <div>
+          <p class="eyebrow">Start in seconds</p>
+          <h2>Turn Zotero into your AI research copilot.</h2>
+          <p class="section__lede">Download the beta, install, and experience conversational literature reviews today.</p>
+        </div>
+        <div class="cta__actions">
+          <a class="btn primary" href="https://github.com/newtontech/Zotero-AI-Newton/releases/download/v0.0.1-beta1/zotero-ai-newton-0.0.1-beta.xpi">Download XPI</a>
+          <a class="btn ghost" href="https://github.com/newtontech/Zotero-AI-Newton" target="_blank" rel="noreferrer">GitHub repo</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="section__header">
+        <p class="eyebrow">FAQ</p>
+        <h2>Everything you need to know</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>Does Newton send my PDFs to the cloud?</summary>
+          <p>No. Data stays local. You control the API provider, URL, and key. Newton keeps your research private.</p>
+        </details>
+        <details>
+          <summary>Which models are supported?</summary>
+          <p>OpenAI, DeepSeek, or any custom LLM endpoint compatible with your API key. Swap models anytime.</p>
+        </details>
+        <details>
+          <summary>How do I contribute?</summary>
+          <p>Clone the <a href="https://github.com/newtontech/Zotero-AI-Newton" target="_blank" rel="noreferrer">GitHub repo</a>, run <code>npm install</code>, then <code>npm run start</code> for hot reload or <code>npm run build</code> for release XPIs.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <div class="logo">Zotero AI Newton</div>
+      <p>Made with ❤️ for researchers worldwide. Star us on GitHub!</p>
+    </div>
+    <div class="footer__links">
+      <a href="https://github.com/newtontech/Zotero-AI-Newton" target="_blank" rel="noreferrer">Repository</a>
+      <a href="https://github.com/newtontech/Zotero-AI-Newton/releases/download/v0.0.1-beta1/zotero-ai-newton-0.0.1-beta.xpi">Download XPI</a>
+      <a href="https://github.com/newtontech/Zotero-AI-Newton/releases" target="_blank" rel="noreferrer">Releases</a>
+    </div>
+  </footer>
+</body>
+</html>
